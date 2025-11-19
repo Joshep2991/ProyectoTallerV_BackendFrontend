@@ -1,0 +1,31 @@
+/* estilo base: paleta NUR (azul fondo, acento amarillo) */
+:root {
+  --nur-blue: #0b4f8a; /* azul oscuro NUR */
+  --nur-yellow: #ffd100; /* amarillo NUR */
+  --card-bg: #ffffff;
+}
+
+body.bg-nur {
+  background: linear-gradient(180deg, var(--nur-blue), #0a3f6a);
+  min-height: 100vh;
+  color: #222;
+}
+
+/* tarjeta transparente sobre fondo */
+.card {
+  border-radius: 12px;
+}
+
+/* logo */
+.logo-small { width: 90px; height: auto; }
+
+/* botones */
+.btn-primary {
+  background: var(--nur-blue);
+  border: none;
+}
+.btn-warning {
+  background: var(--nur-yellow);
+  color: #000;
+  border: none;
+}

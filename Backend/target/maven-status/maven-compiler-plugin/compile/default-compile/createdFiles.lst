@@ -1,0 +1,8 @@
+com\nur\biblioteca\controller\AuthController.class
+com\nur\biblioteca\dto\RegisterRequest.class
+com\nur\biblioteca\repository\UserRepository.class
+com\nur\biblioteca\service\CustomUserDetailsService.class
+com\nur\biblioteca\config\SecurityConfig.class
+com\nur\biblioteca\BibliotecaApplication.class
+com\nur\biblioteca\model\UserAccount.class
+com\nur\biblioteca\service\UserService.class
